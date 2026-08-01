@@ -1,0 +1,103 @@
+cff-version: 1.2.0
+message: "If you use GaussianMVD or its supplementary material, please cite the paper below."
+title: "GaussianMVD: End-to-End Implicit 3D Gaussian Modeling with Probabilistic Decoding for Multi-View Pedestrian Detection"
+abstract: >-
+  Multi-view pedestrian detection mitigates occlusion by aggregating multi-camera
+  observations into a unified bird's-eye-view representation. Existing methods rely
+  on fixed-size voxel grids, which impose spatially discrete and rigid modeling.
+  GaussianMVD is the first end-to-end trainable implicit 3D Gaussian framework for
+  multi-view pedestrian detection: it learns a detection-oriented implicit 3D
+  Gaussian representation from multi-view images using only BEV supervision, with no
+  external models and no multi-stage optimization. A voxel-aligned Gaussian predictor
+  removes pixel-to-Gaussian alignment errors, a sparse BEV rasterizer makes rendering
+  tractable, and posterior probability distribution decoding recovers sub-pixel
+  coordinates from the rendered distribution.
+type: conference-paper
+license: CC-BY-4.0
+url: "https://github.com/sheldoncooper5/GaussianMVD"
+repository-code: "https://github.com/sheldoncooper5/GaussianMVD"
+keywords:
+  - multi-view pedestrian detection
+  - 3D Gaussian splatting
+  - bird's-eye view
+  - multi-camera fusion
+  - probabilistic decoding
+  - scene representation
+  - occlusion handling
+authors:
+  - family-names: Deng
+    given-names: Yunhao
+    orcid: "https://orcid.org/0000-0002-3466-9744"
+    email: 23115072@bjtu.edu.cn
+    affiliation: "Beijing Jiaotong University"
+  - family-names: Sun
+    given-names: Jing
+    orcid: "https://orcid.org/0000-0002-5783-8133"
+    email: jing.sun1@siat.ac.cn
+    affiliation: "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences"
+  - family-names: Li
+    given-names: Honghui
+    orcid: "https://orcid.org/0000-0002-6831-1919"
+    email: hhli@bjtu.edu.cn
+    affiliation: "Beijing Jiaotong University"
+  - family-names: Li
+    given-names: Xiaoyu
+    orcid: "https://orcid.org/0009-0007-3056-5853"
+    email: lixiaoyu_83@163.com
+    affiliation: "China Academy of Railway Sciences"
+  - family-names: Xu
+    given-names: Yifei
+    orcid: "https://orcid.org/0000-0003-3111-2518"
+    email: belonxu_1@xjtu.edu.cn
+    affiliation: "Xi'an Jiaotong University"
+  - family-names: Zhang
+    given-names: Fan
+    orcid: "https://orcid.org/0000-0002-4974-3329"
+    email: zhangfan@siat.ac.cn
+    affiliation: "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences"
+  - family-names: Fan
+    given-names: Jianping
+    orcid: "https://orcid.org/0000-0002-7389-9112"
+    email: jp.fan@siat.ac.cn
+    affiliation: "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences"
+preferred-citation:
+  type: conference-paper
+  title: "GaussianMVD: End-to-End Implicit 3D Gaussian Modeling with Probabilistic Decoding for Multi-View Pedestrian Detection"
+  year: 2026
+  month: 11
+  collection-title: "Proceedings of the 34th ACM International Conference on Multimedia (MM '26)"
+  collection-type: proceedings
+  conference:
+    name: "The 34th ACM International Conference on Multimedia"
+    city: "Rio de Janeiro"
+    country: BR
+    date-start: "2026-11-10"
+    date-end: "2026-11-14"
+  publisher:
+    name: "Association for Computing Machinery"
+    city: "New York, NY"
+    country: US
+  isbn: "979-8-4007-2213-4"
+  doi: "10.1145/3767308.3835140"
+  authors:
+    - family-names: Deng
+      given-names: Yunhao
+      orcid: "https://orcid.org/0000-0002-3466-9744"
+    - family-names: Sun
+      given-names: Jing
+      orcid: "https://orcid.org/0000-0002-5783-8133"
+    - family-names: Li
+      given-names: Honghui
+      orcid: "https://orcid.org/0000-0002-6831-1919"
+    - family-names: Li
+      given-names: Xiaoyu
+      orcid: "https://orcid.org/0009-0007-3056-5853"
+    - family-names: Xu
+      given-names: Yifei
+      orcid: "https://orcid.org/0000-0003-3111-2518"
+    - family-names: Zhang
+      given-names: Fan
+      orcid: "https://orcid.org/0000-0002-4974-3329"
+    - family-names: Fan
+      given-names: Jianping
+      orcid: "https://orcid.org/0000-0002-7389-9112"

@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------------------
+# Local build helper for the supplementary PDF -- source-only, not part of the
+# published repository. See _overleaf-supplementary/HOW-TO-BUILD-THE-PDF.md
+# ---------------------------------------------------------------------------
+_overleaf-supplementary/
+*.zip
+
+# Local-only checklist for the author (push steps, camera-ready reminders).
+SETUP-LOCAL.md
+
+# LaTeX build artefacts (in case anything is ever compiled in-tree)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---------------------------------------------------------------------------
+# Reserved for the code release. Uncomment the relevant lines when the
+# implementation lands here.
+# ---------------------------------------------------------------------------
+# __pycache__/
+# *.py[cod]
+# *.egg-info/
+# .venv/
+# venv/
+# lightning_logs/
+# checkpoints/
+# *.ckpt
+# *.pth
+# wandb/
+# data/
